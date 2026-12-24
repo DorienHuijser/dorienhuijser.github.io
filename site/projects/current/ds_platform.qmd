@@ -1,24 +1,28 @@
 ---
 title: "Data stewardship professionalization"
-description: "A national project to provide training and community resources for data professionals"
+description: "A project to develop a national training and community platform for research data professionals"
 image: "https://researchdata.nl/wp-content/uploads/2025/04/RDNL_Logo_RGB.svg"
 image-alt: "Logo of Research Data Netherlands (RDNL)"
 ---
 
-Since 2025, I have joined the Open Science NL-funded project "[National training and community platform for research data professionals](https://researchdata.nl/en/national-training-and-community-platform-for-research-data-professionals/)" which runs from 2025 until 2028 within the Research Data Netherlands consortium, consisting of 4TU.ResearchData, DANS-KNAW, SURF and Health-RI.
+Since 2025, I have joined the Open Science NL-funded project "[National training and community platform for research data professionals](https://researchdata.nl/en/national-training-and-community-platform-for-research-data-professionals/)" which runs from 2025 until 2028 by the Research Data Netherlands consortium, consisting of 4TU.ResearchData, DANS-KNAW, SURF and Health-RI.
 
 This project consists of four work packages:
 
-- WP1: Project communication and coordination
-- WP2: 
-  - Developing a data steward curriculum and providing certification
-  - Developing new data steward training
-  - Teaching RDNL courses "Essentials 4 Data Support" and "GDPR 4 Data Support"
-  - Developing train-the-trainer materials
-  - Implementing a feedback loop
-- WP3: Delivery of the platform
-- WP4: Sustainability and governance of the platform
+1. Project communication and coordination
+2. Training and community
+3. Delivery of the platform
+4. Sustainability and governance of the platform
 
-At the moment, my involvement is primarily in WP 2.
-In March 2026, we delivered a [first version of the national curriculum](https://doi.org/10.5281/zenodo.17952685) (see also the [blog about the curriculum](https://researchdata.nl/en/2026/03/competency-to-capability-from-curriculum-to-training-programme-for-data-professionals/)).
-Feel free to check out the [project proposal](https://doi.org/10.5281/zenodo.17952713) or get in toch with me about this project.
+I am mostly involved in WP2 and collaborating within WP3:
+
+- 2.1 (co-leading): Developing a data steward curriculum and providing certification: a [first version of the national curriculum](https://doi.org/10.5281/zenodo.17952685) (see also the [blog about the curriculum](https://researchdata.nl/en/2026/03/competency-to-capability-from-curriculum-to-training-programme-for-data-professionals/)) and a [mapping of the current training landscape](https://doi.org/10.5281/zenodo.21338501) (including [the method and raw results](https://doi.org/10.5281/zenodo.21451880)) for data stewards in NL have already been published. A badging policy as well as Learning Paths are upcoming.
+- 2.2: Developing new data steward training. Based on the mapping we did, we are currently investigating developing a Transversal skills training for data stewards. Several initiatives have been organized in 2026 around this:
+  - "[Strategic data stewardship and change management](https://tdcc.nl/evenementen/strategic-data-stewardship-change-management/)" (2026-05-28) by Antje Manske organized by the TDCC LSH
+  - "[Advocacy Skills for Data Stewards](https://www.eventbrite.com/e/sonrai-dans-casdar-masterclass-advocacy-skills-for-data-stewards-tickets-1991069789338)" (2026-06-22), organized by Sonraí, DANS, and CaSDaR
+  - "[Active listening & Non-violent communication](https://www.esciencecenter.nl/event/non-violent-communication-training-for-nl-rse-community/)" (2026-12-01), organized by eScience Center
+- 2.3: Organizing and coaching the RDNL training courses "Essentials 4 Data Support" and "GDPR 4 Data Support". In 2026, I've coached both Dutch ([19 March-21 April](https://researchdata.nl/agenda/gdpr-4-data-support-mar-apr-2026-nl/)) and English ([1 Oct-12 Nov](https://researchdata.nl/agenda/gdpr-4-data-support-oct-nov-2026-en/)) rounds of GDPR 4 Data Support.
+- 2.4: Developing a train-the-trainer workshop for data stewards to learn about course design and teaching. A pilot will be organized in beginning of 2027.
+- 2.5: Implementing a feedback loop: Aside from the many events where we invite feedback, in 2026, we've implemented the [RDNL user panel](https://researchdata.nl/en/community/rdnl-user-panel/). My colleagues also organize an annual RDNL community event.
+
+Feel free to check out the [project proposal](https://doi.org/10.5281/zenodo.17952713), the [RDNL website](https://researchdata.nl/en/), the [interview I gave about this project](https://www.openscience.nl/en/rdnl-works-on-a-national-training-and-community-platform-for-data-stewards), or get in touch with me about this project.

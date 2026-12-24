@@ -6,7 +6,16 @@ image: ../../assets/lightning-talk-sips-2023.jpg
 
 ## 2026
 
-- **Interactive plenary: National training programme for data professionals** and **Workshop: Draw your learning path!** | On location @ Research Data Netherlands Community event | 2026-03-09 | [slides to come]()
+- **RDNL poster presentation** (poster session) | On location @ 4TU.ResearchData community day, Utrecht | 2026-11-09 | [programme](https://www.eventbrite.nl/e/4turesearchdata-community-day-2026-tickets-2003057386564)
+- **RDNL stand at the Werkplaats (market place)** (with Fieke Schoots, Celia van Gelder, and other RDNL colleagues) | On location @ Health-RI conference 2026, Utrecht | 2026-10-29 | [programme](https://www.aanmelder.nl/healthriconferentie2026/programma)
+- **Masking meets Data Stewardship & GDPR** (interactive session with Santosh Ilamparuthi) | On location @ SYNAPSIS projects "Masking Lab", Amsterdam | 2026-10-19 | [programme](https://synapsismasking.org/events/masking-lab) | [results synthesis](https://doi.org/10.5281/zenodo.23503500)
+- **Help shape the national curriculum for research data professionals** (workshop with Fieke Schoots, Michelle van den Berk, Nida van Leersum) | On location @ Netherlands Open Science Festival 2026, Delft | 2026-10-14 | [slides](https://doi.org/10.5281/zenodo.23346815)
+- **A national training programme for data stewards in the Netherlands (RDA Ideas Pitch)** | On location @ Research Data Alliance Plenary 27, London | 2026-10-07 | [slides](https://doi.org/10.5281/zenodo.23321007)
+- **Data Stewards: Professionalisation, Value, Impact** (Professionalizing Data Stewardship Interest Group session, other presenters: Elizabeth Newbold, Liise Lehtsalu, Clara Parente Boavida, Samantha Pearman-Kanza) | On location @ Research Data Alliance Plenary 27, London | 2026-10-06 | [slides](https://doi.org/10.5281/zenodo.23193471)
+- **Landscape Carousel: 4TU.ResearchData** (Table carousel of RDM landscape in NL) | On location @ DCC Onboarding Day, Utrecht | 2026-06-04 | [programme](https://lcrdm.nl/evenementen/onboarding-research-software-support/) | [detailed programme](https://lcrdm.nl/wp-content/uploads/2026/06/NOB-June-4-2026-Connections-June-3.pdf)
+- **Co-Creating the National Training and Community Platform for Data Professionals** (interactive presentation, with Fieke Schoots) | On location @ SURF Research Day 2026, Hilversum | 2026-05-19 | [slides](https://doi.org/10.5281/zenodo.20271390)
+- **Pitch 2: National curriculum for data professionals** | On location @ LEARNFAIR trainer community meeting, Amsterdam | 2026-03-10 | [slides](https://doi.org/10.5281/zenodo.19107455) 
+- **Interactive plenary: National training programme for data professionals** and **Workshop: Draw your learning path!** | On location @ Research Data Netherlands Community event | 2026-03-09 | [slides](https://doi.org/10.5281/zenodo.19334788) | [blog post](https://researchdata.nl/en/2026/04/building-the-foundations-together-reflections-from-our-2026-annual-rdnl-community-platform-event/)
 
 ## 2025
 
